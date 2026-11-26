@@ -8,7 +8,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 | Version | Tag | Upstream commit | Hardening report |
 |---------|-----|-----------------|------------------|
-| v3.14.0 | [`v3.14.0`](https://github.com/chainguard-actions/peter-evans-create-pull-request/tree/v3.14.0) | [`18f7dc0`](https://github.com/peter-evans/create-pull-request/commit/18f7dc018cc2cd597073088f7c7591b9d1c02672) | — |
+| v3.14.0 | [`v3.14.0`](https://github.com/chainguard-actions/peter-evans-create-pull-request/tree/v3.14.0) | [`18f7dc0`](https://github.com/peter-evans/create-pull-request/commit/18f7dc018cc2cd597073088f7c7591b9d1c02672) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-create-pull-request/blob/v3.14.0/HARDENING.md) |
 | v5 | [`v5`](https://github.com/chainguard-actions/peter-evans-create-pull-request/tree/v5) | [`4e1beaa`](https://github.com/peter-evans/create-pull-request/commit/4e1beaa7521e8b457b572c090b25bd3db56bf1c5) | — |
 | v6.0.5 | [`v6.0.5`](https://github.com/chainguard-actions/peter-evans-create-pull-request/tree/v6.0.5) | [`6d6857d`](https://github.com/peter-evans/create-pull-request/commit/6d6857d36972b65feb161a90e484f2984215f83e) | — |
 | v6.1.0 | [`v6.1.0`](https://github.com/chainguard-actions/peter-evans-create-pull-request/tree/v6.1.0) | [`c5a7806`](https://github.com/peter-evans/create-pull-request/commit/c5a7806660adbe173f04e3e038b0ccdcd758773c) | — |
