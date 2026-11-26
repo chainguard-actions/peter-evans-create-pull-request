@@ -1,6 +1,16 @@
 {
   "owner": "peter-evans",
   "repo": "create-pull-request",
-  "version": "",
-  "url": "https://github.com/peter-evans/create-pull-request"
+  "version": "v5.0.3",
+  "commit_sha": "4e1beaa7521e8b457b572c090b25bd3db56bf1c5",
+  "url": "https://github.com/peter-evans/create-pull-request",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/peter-evans/create-pull-request/v5.0.3/sha256-45d21de88ee67f75c3b09117cff1e2629b2f1b915eebf9abade11865a7e6558e.tar.gz",
+    "sha256": "45d21de88ee67f75c3b09117cff1e2629b2f1b915eebf9abade11865a7e6558e",
+    "size_bytes": 173656
+  }
 }
