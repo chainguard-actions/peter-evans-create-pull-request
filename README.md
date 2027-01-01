@@ -22,6 +22,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v8.1.3 | [`v8.1.3`](https://github.com/chainguard-actions/peter-evans-create-pull-request/tree/v8.1.3) | [`3ffccac`](https://github.com/peter-evans/create-pull-request/commit/3ffccacd46053766916f087ce41d627c0b8cf2d1) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-create-pull-request/blob/v8.1.3/HARDENING.md) |
 | v8.1.4 | [`v8.1.4`](https://github.com/chainguard-actions/peter-evans-create-pull-request/tree/v8.1.4) | [`197560e`](https://github.com/peter-evans/create-pull-request/commit/197560e40247a4a511e4a792e6dbcfbcabd37b03) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-create-pull-request/blob/v8.1.4/HARDENING.md) |
 | v8.1.5 | [`v8.1.5`](https://github.com/chainguard-actions/peter-evans-create-pull-request/tree/v8.1.5) | [`e5b5aa8`](https://github.com/peter-evans/create-pull-request/commit/e5b5aa8e18f676760a46ca8f5678522165749f77) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-create-pull-request/blob/v8.1.5/HARDENING.md) |
+| v8.1.6 | [`v8.1.6`](https://github.com/chainguard-actions/peter-evans-create-pull-request/tree/v8.1.6) | [`9f65713`](https://github.com/peter-evans/create-pull-request/commit/9f65713476493cc4f5e5936bffc153e912e103d6) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-create-pull-request/blob/v8.1.6/HARDENING.md) |
 
 ## Privacy
 
